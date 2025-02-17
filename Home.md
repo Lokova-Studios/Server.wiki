@@ -1,1 +1,1 @@
-Welcome to the Server wiki!
+欢迎加入 LokovaMC 插件生存服务器。你可以参阅本文档获取更多信息，也可以加入我们的 [Discord 群组](https://discord.gg/BDZFRWkFr2) 与其他人交流。
