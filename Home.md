@@ -1,1 +1,1 @@
-欢迎加入LokovaMC插件生存服务器。你可以参阅本文档获取更多信息，也可以加入我们的[Discord群组](https://discord.gg/BDZFRWkFr2)与其他人交流。
+欢迎加入LokovaMC插件生存服务器。你可以参阅本文档获取更多信息，也可以加入我们的[Discord群组](https://discord.gg/NdmjGDEGeS)与其他人交流。
